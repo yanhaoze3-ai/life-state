@@ -1,0 +1,9 @@
+{
+ "vitals": {
+  "enabled": true,
+  "sleep_start": "23:10",
+  "sleep_end": "07:20",
+  "llm_appraisal_enabled": false,
+  "llm_appraisal_model": ""
+ }
+}

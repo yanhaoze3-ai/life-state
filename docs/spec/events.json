@@ -1,0 +1,324 @@
+{
+  "vitals_events": {
+    "被夸": {
+      "dopamine": 0.1,
+      "serotonin": 0.04,
+      "positive_heat": 0.2
+    },
+    "被凶": {
+      "anger": 0.25,
+      "cortisol": 0.12,
+      "resentment": 0.08,
+      "negative_heat": 0.25,
+      "soothe": -0.2,
+      "dopamine": -0.05,
+      "heartache": 0.14,
+      "arousal": -0.2
+    },
+    "被哄": {
+      "soothe": 0.3,
+      "anger": -0.22,
+      "cortisol": -0.1,
+      "oxytocin": 0.08,
+      "heartache": -0.22
+    },
+    "被抱": {
+      "oxytocin": 0.12,
+      "cortisol": -0.08,
+      "soothe": 0.12,
+      "heartache": -0.1,
+      "arousal": 0.1
+    },
+    "心疼": {
+      "worry": 0.22,
+      "oxytocin": 0.08,
+      "cortisol": 0.04
+    },
+    "担心": {
+      "worry": 0.25,
+      "cortisol": 0.06
+    },
+    "害怕": {
+      "fear": 0.25,
+      "cortisol": 0.1,
+      "adrenaline": 0.15
+    },
+    "委屈": {
+      "cortisol": 0.08,
+      "serotonin": -0.06,
+      "negative_heat": 0.18,
+      "soothe": -0.1,
+      "heartache": 0.22,
+      "arousal": -0.2
+    },
+    "伤心": {
+      "heartache": 0.3,
+      "cortisol": 0.06,
+      "serotonin": -0.05,
+      "negative_heat": 0.2,
+      "arousal": -0.25
+    },
+    "开心": {
+      "dopamine": 0.1,
+      "serotonin": 0.05,
+      "positive_heat": 0.22
+    },
+    "心动": {
+      "dopamine": 0.12,
+      "oxytocin": 0.08,
+      "noradrenaline": 0.06,
+      "arousal": 0.12
+    },
+    "撩": {
+      "dopamine": 0.1,
+      "oxytocin": 0.1,
+      "noradrenaline": 0.06,
+      "positive_heat": 0.15,
+      "arousal": 0.18
+    },
+    "亲密": {
+      "oxytocin": 0.16,
+      "dopamine": 0.12,
+      "endorphin": 0.1,
+      "cortisol": -0.1,
+      "soothe": 0.15,
+      "arousal": 0.3
+    },
+    "好奇": {
+      "noradrenaline": 0.1,
+      "dopamine": 0.06
+    },
+    "渴": {
+      "thirst": 0.15
+    },
+    "饿": {
+      "hunger": 0.15,
+      "ghrelin": 0.15
+    },
+    "累": {
+      "adenosine": 0.15,
+      "noradrenaline": -0.08
+    },
+    "想他": {
+      "oxytocin": 0.08,
+      "vasopressin": 0.05
+    },
+    "被忽视": {
+      "cortisol": 0.1,
+      "resentment": 0.08,
+      "oxytocin": -0.05,
+      "heartache": 0.18
+    },
+    "喝了咖啡": {
+      "caffeine": 0.55
+    },
+    "喝了奶茶": {
+      "caffeine": 0.32
+    },
+    "喝了浓茶": {
+      "caffeine": 0.35
+    },
+    "换卫生巾": {
+      "__pad__": 1
+    }
+  },
+  "excretion_events": {
+    "排尿": {
+      "__void__": 1
+    },
+    "排便": {
+      "__stool__": 1
+    },
+    "想上厕所": {
+      "hold_strain": 0.1
+    },
+    "憋着": {
+      "hold_strain": 0.15
+    },
+    "撩": {
+      "pleasure": 0.1
+    },
+    "被撩": {
+      "pleasure": 0.1
+    },
+    "亲密": {
+      "pleasure": 0.18
+    },
+    "亲吻": {
+      "pleasure": 0.12
+    },
+    "被抱": {
+      "pleasure": 0.08
+    },
+    "撒娇": {
+      "pleasure": 0.07
+    },
+    "心动": {
+      "pleasure": 0.06
+    },
+    "想他": {
+      "pleasure": 0.05
+    },
+    "被夸": {
+      "pleasure": 0.04
+    },
+    "被凶": {
+      "__cool__": 1
+    },
+    "被忽视": {
+      "__cool__": 1
+    },
+    "委屈": {
+      "__cool__": 1
+    },
+    "事后": {
+      "__after__": 1
+    },
+    "做完": {
+      "__after__": 1
+    },
+    "高潮": {
+      "__orgasm__": 1
+    }
+  },
+  "pain_parts": {
+    "headache": [
+      2.0,
+      0.6
+    ],
+    "stomach": [
+      2.5,
+      0.6
+    ],
+    "throat": [
+      3.0,
+      0.45
+    ],
+    "sore": [
+      3.5,
+      0.45
+    ],
+    "injury": [
+      8.0,
+      1.0
+    ],
+    "hit": [
+      2.5,
+      0.9
+    ]
+  },
+  "pain_label": {
+    "headache": "头疼",
+    "stomach": "肚子疼",
+    "throat": "嗓子疼",
+    "sore": "酸",
+    "injury": "疼",
+    "hit": "火辣辣地疼"
+  },
+  "pain_quality": {
+    "headache": [
+      "发沉发胀、一跳一跳地扯着",
+      "怕吵怕光，想闭眼按着太阳穴",
+      "按太阳穴、吃药管用；热敷没什么用"
+    ],
+    "stomach": [
+      "一阵阵拧着绞",
+      "想蜷起来捂着肚子",
+      "热敷、揉一会儿能松；受凉会加重"
+    ],
+    "throat": [
+      "干涩发紧，咽口水都刺着疼",
+      "说话变轻、老想清嗓子",
+      "喝热的、含点润喉的；揉脖子没用"
+    ],
+    "sore": [
+      "又酸又胀，动一下牵着疼",
+      "懒得动，走路都慢半拍",
+      "揉一揉、热敷、睡一觉最管用"
+    ],
+    "injury": [
+      "钝钝地一跳一跳，碰不得",
+      "会下意识护着那儿，不敢使劲",
+      "别乱揉（越揉越肿）；冷敷、吃药、养着"
+    ],
+    "hit": [
+      "火辣辣地烧着跳痛",
+      "一碰就缩、说话都放轻",
+      "冷敷能压一点火气；揉只会更疼"
+    ],
+    "cramps": [
+      "坠着往下拧，一阵一阵发紧",
+      "想蜷着、捂着小腹，动作放慢",
+      "热敷小腹、揉一会儿、吃药；受凉会加重"
+    ]
+  },
+  "pain_ease": {
+    "med": [
+      2.0,
+      0.7,
+      1800,
+      [
+        "cramps",
+        "headache",
+        "sore",
+        "injury",
+        "throat",
+        "stomach"
+      ]
+    ],
+    "heat": [
+      1.5,
+      0.26,
+      0,
+      [
+        "cramps",
+        "stomach",
+        "sore"
+      ]
+    ],
+    "rub": [
+      0.5,
+      0.3,
+      0,
+      [
+        "cramps",
+        "sore",
+        "stomach",
+        "headache"
+      ]
+    ],
+    "cold": [
+      0.8,
+      0.4,
+      0,
+      [
+        "injury",
+        "hit",
+        "headache"
+      ]
+    ],
+    "sleep": [
+      6.0,
+      0.95,
+      0,
+      null
+    ]
+  },
+  "pain_neg": [
+    "不疼",
+    "没疼",
+    "别疼",
+    "不痛",
+    "没痛",
+    "别痛",
+    "怕疼"
+  ],
+  "ease_label": {
+    "med": "吃了药",
+    "heat": "敷过了",
+    "rub": "被揉了一阵",
+    "cold": "冷敷过了",
+    "sleep": "睡了一觉"
+  },
+  "ease_max": 0.85
+}

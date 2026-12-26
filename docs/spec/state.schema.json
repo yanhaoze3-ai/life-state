@@ -1,0 +1,1112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "life-state/state.schema.json",
+  "title": "life_state state (vitals.json)",
+  "description": "生命状态对象（vitals.json）的字段、类型与初始默认值；额外键允许存在。",
+  "type": "object",
+  "properties": {
+    "_accident_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_accident_day": {
+      "type": "integer",
+      "default": -1
+    },
+    "_accident_kind": {
+      "type": "string",
+      "default": ""
+    },
+    "_act_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_after_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_after_kind": {
+      "type": "string",
+      "default": ""
+    },
+    "_after_tau_mul": {
+      "type": "number",
+      "default": 1.0
+    },
+    "_alarm_day": {
+      "type": "string",
+      "default": ""
+    },
+    "_asleep_since": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_bed_flush_day": {
+      "type": "integer",
+      "default": -1
+    },
+    "_bed_since": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_bite_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_caf_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_care_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_condom": {
+      "type": "boolean",
+      "default": false
+    },
+    "_cool_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_cry_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_cry_comf_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_cry_kind": {
+      "type": "string",
+      "default": ""
+    },
+    "_cry_out_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_cry_soothe": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_cuddle_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_cum_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_dream_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_dream_tone": {
+      "type": "string",
+      "default": ""
+    },
+    "_dry_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_edge_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_edge_fail_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_edge_fail_n": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_ev_at": {
+      "type": "object",
+      "default": {}
+    },
+    "_force": {
+      "type": "number",
+      "default": 0.35
+    },
+    "_fric": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_full_since": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_got_up_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_her_act": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_her_act_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_her_do": {
+      "type": "string",
+      "default": ""
+    },
+    "_her_do_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_his": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_his_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_his_done_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_his_ref_until": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_hold": {
+      "type": "boolean",
+      "default": false
+    },
+    "_hold_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_intim_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_last_sleep_kind": {
+      "type": "string",
+      "default": ""
+    },
+    "_lie_in_min": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_lube": {
+      "type": "number",
+      "default": 0.1
+    },
+    "_moan_ask_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_morning_after_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_morning_after_day": {
+      "type": "integer",
+      "default": -1
+    },
+    "_morning_cum": {
+      "type": "boolean",
+      "default": false
+    },
+    "_morning_day": {
+      "type": "integer",
+      "default": -1
+    },
+    "_morning_risk": {
+      "type": "boolean",
+      "default": false
+    },
+    "_morning_sore": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_night_full_since": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_night_keep": {
+      "type": "object",
+      "default": {}
+    },
+    "_night_solo_day": {
+      "type": "integer",
+      "default": -1
+    },
+    "_nocturia_day": {
+      "type": "integer",
+      "default": -1
+    },
+    "_nocturia_deep_day": {
+      "type": "integer",
+      "default": -1
+    },
+    "_offline_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_orgasm_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_orgasm_grade": {
+      "type": "string",
+      "default": ""
+    },
+    "_oversens_until": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_pace": {
+      "type": "number",
+      "default": 0.4
+    },
+    "_pad_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_pad_change_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_pain_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_pain_kind": {
+      "type": "string",
+      "default": ""
+    },
+    "_peak_until": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_pen_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_place": {
+      "type": "string",
+      "default": ""
+    },
+    "_place_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_plan_go_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_plan_go_kind": {
+      "type": "string",
+      "default": ""
+    },
+    "_plateau_credit": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_pos": {
+      "type": "string",
+      "default": ""
+    },
+    "_pos_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_relief_how": {
+      "type": "string",
+      "default": ""
+    },
+    "_round": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_sat_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_say_at": {
+      "type": "object",
+      "default": {}
+    },
+    "_seek_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_seek_how": {
+      "type": "string",
+      "default": ""
+    },
+    "_self_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_self_toy_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_serve": {
+      "type": "string",
+      "default": ""
+    },
+    "_serve_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_serve_n": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_sex_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_sleep_breaks": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_sleep_keep": {
+      "type": "object",
+      "default": {}
+    },
+    "_sleep_resume_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_spot": {
+      "type": "string",
+      "default": ""
+    },
+    "_spot_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_spot_h": {
+      "type": "object",
+      "default": {}
+    },
+    "_spot_n": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_stim_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_stim_n": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_stim_txt": {
+      "type": "string",
+      "default": ""
+    },
+    "_stool_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_sup_burst_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_suppress": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_sync_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_sync_n": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_toy": {
+      "type": "string",
+      "default": ""
+    },
+    "_toy_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_toy_level": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_unfinished_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_void_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "_wake_stage": {
+      "type": "string",
+      "default": ""
+    },
+    "_was_asleep": {
+      "type": "boolean",
+      "default": false
+    },
+    "_woke_at": {
+      "type": "number",
+      "default": 0.0
+    },
+    "acetylcholine": {
+      "type": "number",
+      "default": 0.45
+    },
+    "acth": {
+      "type": "number",
+      "default": 0.15
+    },
+    "adenosine": {
+      "type": "number",
+      "default": 0.2
+    },
+    "adrenaline": {
+      "type": "number",
+      "default": 0.05
+    },
+    "afterglow": {
+      "type": "number",
+      "default": 0.0
+    },
+    "anger": {
+      "type": "number",
+      "default": 0.0
+    },
+    "angiotensin": {
+      "type": "number",
+      "default": 0.1
+    },
+    "arousal": {
+      "type": "number",
+      "default": 0.0
+    },
+    "asleep": {
+      "type": "boolean",
+      "default": false
+    },
+    "bladder": {
+      "type": "number",
+      "default": 0.25
+    },
+    "bladder_need": {
+      "type": "number",
+      "default": 0.0
+    },
+    "bladder_relief": {
+      "type": "number",
+      "default": 0.0
+    },
+    "bladder_tired": {
+      "type": "number",
+      "default": 0.0
+    },
+    "blood_volume": {
+      "type": "number",
+      "default": 0.85
+    },
+    "body_sense": {
+      "type": "object",
+      "default": {},
+      "description": "身体部位感受派生块（由 body_sense.derive 写入）"
+    },
+    "bowel": {
+      "type": "number",
+      "default": 0.3
+    },
+    "bowel_need": {
+      "type": "number",
+      "default": 0.0
+    },
+    "breath_load": {
+      "type": "number",
+      "default": 0.31
+    },
+    "breath_rate": {
+      "type": "number",
+      "default": 15.5
+    },
+    "caffeine": {
+      "type": "number",
+      "default": 0.0
+    },
+    "chills": {
+      "type": "number",
+      "default": 0.0
+    },
+    "clinginess": {
+      "type": "number",
+      "default": 0.5
+    },
+    "congestion": {
+      "type": "number",
+      "default": 0.0
+    },
+    "core_temp": {
+      "type": "number",
+      "default": 36.6
+    },
+    "cortisol": {
+      "type": "number",
+      "default": 0.2
+    },
+    "cough": {
+      "type": "number",
+      "default": 0.0
+    },
+    "cramps": {
+      "type": "number",
+      "default": 0.0
+    },
+    "craving_salt": {
+      "type": "number",
+      "default": 0.0
+    },
+    "craving_sweet": {
+      "type": "number",
+      "default": 0.0
+    },
+    "crh": {
+      "type": "number",
+      "default": 0.15
+    },
+    "cry_stage": {
+      "type": "string",
+      "default": ""
+    },
+    "cum_inside": {
+      "type": "boolean",
+      "default": false
+    },
+    "cycle_day": {
+      "type": "integer",
+      "default": 0
+    },
+    "cycle_dom": {
+      "type": "integer",
+      "default": 5
+    },
+    "cycle_len": {
+      "type": "integer",
+      "default": 28
+    },
+    "cycle_phase": {
+      "type": "string",
+      "default": ""
+    },
+    "cytokines": {
+      "type": "number",
+      "default": 0.0
+    },
+    "digest_stage": {
+      "type": "string",
+      "default": ""
+    },
+    "dizzy": {
+      "type": "number",
+      "default": 0.0
+    },
+    "dominance": {
+      "type": "number",
+      "default": 0.5
+    },
+    "dopamine": {
+      "type": "number",
+      "default": 0.5
+    },
+    "dread": {
+      "type": "number",
+      "default": 0.0
+    },
+    "drink_mem_at": {
+      "type": "integer",
+      "default": 0
+    },
+    "drowsy": {
+      "type": "number",
+      "default": 0.0
+    },
+    "ease_src": {
+      "type": "object",
+      "default": {}
+    },
+    "emotion": {
+      "type": "object",
+      "default": {},
+      "description": "情绪层派生块（由 emotion.compute 写入）"
+    },
+    "emotion_level": {
+      "type": "string",
+      "default": "安心",
+      "description": "当前情绪主标签（中文形容词）"
+    },
+    "endorphin": {
+      "type": "number",
+      "default": 0.45
+    },
+    "energy": {
+      "type": "number",
+      "default": 0.6
+    },
+    "estrogen": {
+      "type": "number",
+      "default": 0.35
+    },
+    "fear": {
+      "type": "number",
+      "default": 0.0
+    },
+    "fever": {
+      "type": "number",
+      "default": 0.0
+    },
+    "flow": {
+      "type": "number",
+      "default": 0.0
+    },
+    "fluid_queue": {
+      "type": "number",
+      "default": 0.0
+    },
+    "flush": {
+      "type": "number",
+      "default": 0.0
+    },
+    "ghrelin": {
+      "type": "number",
+      "default": 0.3
+    },
+    "glucagon": {
+      "type": "number",
+      "default": 0.1
+    },
+    "glucose": {
+      "type": "number",
+      "default": 0.65
+    },
+    "grogginess": {
+      "type": "number",
+      "default": 0.0
+    },
+    "groggy_until": {
+      "type": "integer",
+      "default": 0
+    },
+    "gut_boost": {
+      "type": "number",
+      "default": 0.0
+    },
+    "gut_relief": {
+      "type": "number",
+      "default": 0.0
+    },
+    "happiness": {
+      "type": "number",
+      "default": 0.55
+    },
+    "heart_load": {
+      "type": "number",
+      "default": 0.22
+    },
+    "heart_rate": {
+      "type": "number",
+      "default": 70.0
+    },
+    "heartache": {
+      "type": "number",
+      "default": 0.05
+    },
+    "hold_strain": {
+      "type": "number",
+      "default": 0.0
+    },
+    "hunger": {
+      "type": "number",
+      "default": 0.35
+    },
+    "illness_phase": {
+      "type": "string",
+      "default": ""
+    },
+    "illness_stage": {
+      "type": "string",
+      "default": ""
+    },
+    "in_bed": {
+      "type": "boolean",
+      "default": false
+    },
+    "insulin": {
+      "type": "number",
+      "default": 0.12
+    },
+    "irritability": {
+      "type": "number",
+      "default": 0.3
+    },
+    "last_drink": {
+      "type": "integer",
+      "default": 0
+    },
+    "last_drink_at": {
+      "type": "integer",
+      "default": 0
+    },
+    "last_meal": {
+      "type": "integer",
+      "default": 0
+    },
+    "last_msg": {
+      "type": "integer",
+      "default": 0
+    },
+    "last_soothe": {
+      "type": "integer",
+      "default": 0
+    },
+    "last_stool": {
+      "type": "number",
+      "default": 0.0
+    },
+    "last_taste_at": {
+      "type": "integer",
+      "default": 0
+    },
+    "last_update": {
+      "type": "integer",
+      "default": 0
+    },
+    "last_void": {
+      "type": "number",
+      "default": 0.0
+    },
+    "leptin": {
+      "type": "number",
+      "default": 0.55
+    },
+    "libido": {
+      "type": "number",
+      "default": 0.3
+    },
+    "loneliness": {
+      "type": "number",
+      "default": 0.3
+    },
+    "melatonin": {
+      "type": "number",
+      "default": 0.0
+    },
+    "mortality": {
+      "type": "number",
+      "default": 0.0
+    },
+    "negative_heat": {
+      "type": "number",
+      "default": 0.0
+    },
+    "noradrenaline": {
+      "type": "number",
+      "default": 0.45
+    },
+    "orgasm_charge": {
+      "type": "number",
+      "default": 0.0
+    },
+    "orgasm_count": {
+      "type": "number",
+      "default": 0.0
+    },
+    "orgasm_intensity": {
+      "type": "number",
+      "default": 0.0
+    },
+    "orgasm_stage": {
+      "type": "string",
+      "default": "平静"
+    },
+    "osmolality": {
+      "type": "number",
+      "default": 0.35
+    },
+    "oxytocin": {
+      "type": "number",
+      "default": 0.45
+    },
+    "pad_full": {
+      "type": "number",
+      "default": 0.0
+    },
+    "pain": {
+      "type": "number",
+      "default": 0.0
+    },
+    "pain_ease": {
+      "type": "number",
+      "default": 0.0
+    },
+    "pain_help": {
+      "type": "string",
+      "default": ""
+    },
+    "pain_kind": {
+      "type": "string",
+      "default": ""
+    },
+    "pain_quality": {
+      "type": "string",
+      "default": ""
+    },
+    "pain_src": {
+      "type": "object",
+      "default": {},
+      "description": "疼痛账本：{部位: {v: 强度, at: 时间戳}}"
+    },
+    "pleasure": {
+      "type": "number",
+      "default": 0.0
+    },
+    "pleasure_hi_since": {
+      "type": "number",
+      "default": 0.0
+    },
+    "pms": {
+      "type": "number",
+      "default": 0.0
+    },
+    "positive_heat": {
+      "type": "number",
+      "default": 0.0
+    },
+    "post_meal_drowsy": {
+      "type": "number",
+      "default": 0.0
+    },
+    "post_want": {
+      "type": "number",
+      "default": 0.3
+    },
+    "proactive_bias": {
+      "type": "number",
+      "default": 1.0
+    },
+    "progesterone": {
+      "type": "number",
+      "default": 0.2
+    },
+    "refractory": {
+      "type": "number",
+      "default": 0.0
+    },
+    "resentment": {
+      "type": "number",
+      "default": 0.0
+    },
+    "rumination": {
+      "type": "number",
+      "default": 0.0
+    },
+    "sadness": {
+      "type": "number",
+      "default": 0.2
+    },
+    "satiation": {
+      "type": "number",
+      "default": 0.0
+    },
+    "seek_count": {
+      "type": "number",
+      "default": 0.0
+    },
+    "self_count": {
+      "type": "number",
+      "default": 0.0
+    },
+    "serotonin": {
+      "type": "number",
+      "default": 0.65
+    },
+    "sex_condom": {
+      "type": "boolean",
+      "default": false
+    },
+    "sex_force": {
+      "type": "number",
+      "default": 0.35
+    },
+    "sex_fric": {
+      "type": "number",
+      "default": 0.0
+    },
+    "sex_her_act": {
+      "type": "number",
+      "default": 0.0
+    },
+    "sex_her_do": {
+      "type": "string",
+      "default": ""
+    },
+    "sex_his": {
+      "type": "number",
+      "default": 0.0
+    },
+    "sex_hold": {
+      "type": "boolean",
+      "default": false
+    },
+    "sex_lube": {
+      "type": "number",
+      "default": 0.1
+    },
+    "sex_pace": {
+      "type": "number",
+      "default": 0.4
+    },
+    "sex_pain": {
+      "type": "string",
+      "default": ""
+    },
+    "sex_phase": {
+      "type": "string",
+      "default": ""
+    },
+    "sex_place": {
+      "type": "string",
+      "default": ""
+    },
+    "sex_pos": {
+      "type": "string",
+      "default": ""
+    },
+    "sex_round": {
+      "type": "integer",
+      "default": 0
+    },
+    "sex_serve": {
+      "type": "string",
+      "default": ""
+    },
+    "sex_spot": {
+      "type": "string",
+      "default": ""
+    },
+    "sex_toy": {
+      "type": "string",
+      "default": ""
+    },
+    "shiver": {
+      "type": "number",
+      "default": 0.0
+    },
+    "sleep_cycle": {
+      "type": "integer",
+      "default": 0
+    },
+    "sleep_debt": {
+      "type": "number",
+      "default": 0.0
+    },
+    "sleep_depth": {
+      "type": "number",
+      "default": 0.0
+    },
+    "sleep_kind": {
+      "type": "string",
+      "default": ""
+    },
+    "sleep_need": {
+      "type": "number",
+      "default": 8.0
+    },
+    "sleep_quality": {
+      "type": "number",
+      "default": 0.0
+    },
+    "sleep_stage": {
+      "type": "string",
+      "default": ""
+    },
+    "sleep_started": {
+      "type": "integer",
+      "default": 0
+    },
+    "sleep_want": {
+      "type": "number",
+      "default": 0.0
+    },
+    "sleepiness": {
+      "type": "number",
+      "default": 0.3
+    },
+    "sneeze": {
+      "type": "number",
+      "default": 0.0
+    },
+    "soothe": {
+      "type": "number",
+      "default": 0.0
+    },
+    "stool_form": {
+      "type": "string",
+      "default": "正常"
+    },
+    "stool_gap_h": {
+      "type": "number",
+      "default": 0.0
+    },
+    "stool_hard": {
+      "type": "number",
+      "default": 0.0
+    },
+    "suppress_state": {
+      "type": "string",
+      "default": ""
+    },
+    "sweat": {
+      "type": "number",
+      "default": 0.0
+    },
+    "thirst": {
+      "type": "number",
+      "default": 0.25
+    },
+    "urine_boost": {
+      "type": "number",
+      "default": 0.0
+    },
+    "valence": {
+      "type": "number",
+      "default": 0.55
+    },
+    "vasopressin": {
+      "type": "number",
+      "default": 0.3
+    },
+    "void_need": {
+      "type": "number",
+      "default": 0.0
+    },
+    "void_relief": {
+      "type": "number",
+      "default": 0.0
+    },
+    "wake_after": {
+      "type": "integer",
+      "default": 0
+    },
+    "worry": {
+      "type": "number",
+      "default": 0.0
+    }
+  },
+  "additionalProperties": true,
+  "x-source": "life_state.vitals._defaults() + life_state.excretion_pleasure.defaults()",
+  "x-note": "数值型字段多在 0..1（core_temp 摄氏度、heart_rate bpm、时间戳为 Unix 秒）；派生字段 heart_load/breath_load/emotion/body_sense/reply_target 运行时写入。"
+}

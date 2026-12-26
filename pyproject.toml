@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "life-state"
+version = "0.1.0"
+description = "Life State Engine: virtual-character physiology, lexicon hit tables and prompt injection (standalone, stdlib-only)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "life-state contributors" }]
+keywords = ["life-state", "virtual-character", "physiology", "roleplay", "prompt-injection", "lexicon"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Games/Entertainment :: Role-Playing",
+]
+dependencies = []
+
+[project.scripts]
+life-vitals = "life_state.vitals:main"
+life-lexicon = "life_state.lexicon_cmd:main"
+
+[tool.setuptools]
+packages = ["life_state"]

@@ -1,0 +1,55 @@
+{
+  "generator": "tools/export_spec.py",
+  "files": {
+    "defaults.json": {
+      "vitals_keys": 274,
+      "excretion_pleasure_keys": 130,
+      "roles": "默认状态（新状态的初始值）"
+    },
+    "state.schema.json": {
+      "properties": 274,
+      "roles": "状态字段类型与默认值（移植时据此生成默认状态/校验）"
+    },
+    "lexicon_groups.json": {
+      "groups_base": 29,
+      "groups_base_words": 338,
+      "stim_rules": 9,
+      "stim_rules_words": 135,
+      "go_groups": 10,
+      "go_groups_words": 79,
+      "sex_groups": 44,
+      "sex_groups_words": 400,
+      "roles": "出厂词表（外挂词表 lexicon_extra.json 通过 add/drop 合并）"
+    },
+    "events.json": {
+      "vitals_events": 23,
+      "excretion_events": 19,
+      "pain_parts": 6,
+      "roles": "事件 → 字段增量表、疼痛参数"
+    },
+    "emotion.json": {
+      "emotions": 32,
+      "levels": 5,
+      "roles": "情绪名/家族/强度档/各情绪对行为倾向的效果"
+    },
+    "params.json": {
+      "modules": [
+        "body",
+        "body_sense",
+        "config",
+        "emotion",
+        "excretion_pleasure",
+        "lexicon_ext",
+        "life_bridge",
+        "prompt_inject",
+        "scar",
+        "vitals",
+        "vitals_yesterday"
+      ],
+      "P_keys": 203,
+      "roles": "排泄/快感 P 参数表与各模块重要常量"
+    }
+  },
+  "life_state_version": "0.1.0",
+  "skipped": []
+}
