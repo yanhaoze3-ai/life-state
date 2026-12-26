@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# 临时/检查目录
+_tmp*/
+_check/
+*.tmp
+*.lock
+
+# 运行期数据（保留空示例/模板）
+data/*.json
+!data/config.example.json
+!data/lexicon_extra.json
+data/*.txt
+data/vitals.json.lock
+data/vitals_history/
+data/messages/
+data/self/
+
+# 备份与系统文件
+*.bak
+*.orig
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
