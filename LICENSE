@@ -20,15 +20,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-来源与许可说明：
-
-本仓库（life-state）的生理系统、词库命中、提示词注入模块从「群相（QunXiang）」
-项目中拆分并解耦独立而来。群相项目以 MIT License 发布，版权归
-「群相灵（Persona Morph）项目贡献者」所有；本仓库对拆分部分沿用同一 MIT 许可，
-并保留原版权声明。
-
-群相项目曾参考 qq-agent（MIT，作者 Kondius）、qq-bridge（Derpyu520）、
-DeepSeek-Balance-Whale-Widget 等开源项目的思路；本仓库不包含这些项目的代码。

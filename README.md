@@ -265,6 +265,15 @@ DSH 插件（JS/TS、浏览器/Node、JSON 持久化）或其它平台版本。*
   已做隐私脱敏（无姓名/昵称/wxid/学校/住址/真实聊天原文/真实状态数据）。
 - 原项目其它模块（人设、记忆、群聊调度、语音、朋友圈等）不在本仓库。
 
+### 来源与许可说明
+
+- 本仓库（life-state）的生理系统、词库命中、提示词注入模块从「群相（QunXiang）」
+  项目中拆分并解耦独立而来。群相项目以 MIT License 发布，版权归
+  「群相灵（Persona Morph）项目贡献者」所有；本仓库对拆分部分沿用同一 MIT 许可，
+  并保留原版权声明（见 [`LICENSE`](LICENSE)）。
+- 群相项目曾参考 qq-agent（MIT，作者 Kondius）、qq-bridge（Derpyu520）、
+  DeepSeek-Balance-Whale-Widget 等开源项目的思路；本仓库不包含这些项目的代码。
+
 ---
 
 ## 限制与边界
